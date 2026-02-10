@@ -1,0 +1,33 @@
+{
+  "name": "task-manager-platform",
+  "version": "1.0.0",
+  "description": "Task Manager Platform - A task management system with API server and background workers",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "start:worker": "node dist/worker.js",
+    "dev": "ts-node src/index.ts",
+    "dev:worker": "ts-node src/worker.ts"
+  },
+  "dependencies": {
+    "@sendgrid/mail": "^7.7.0",
+    "amqplib": "^0.10.3",
+    "dd-trace": "^5.0.0",
+    "express": "^4.18.2",
+    "ioredis": "^5.3.2",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.11.3",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/amqplib": "^0.10.4",
+    "@types/express": "^4.17.21",
+    "@types/jsonwebtoken": "^9.0.5",
+    "@types/node": "^20.10.0",
+    "@types/pg": "^8.10.9",
+    "@types/uuid": "^9.0.7",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.2"
+  }
+}
